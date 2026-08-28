@@ -1,6 +1,6 @@
 # Research and Extended Paper Link
 Research work folder, you can find some area of my research and research question that i'am interested to explore contact me you want to work on it by mail :
-- contact(at)axeloscar(dot)com
+- research(at)axeloscar(dot)com
 
 You can also check the **Releases** page to find extended, proof-oriented, or support versions prepared for conference or journal submissions.
 
