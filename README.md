@@ -5,7 +5,7 @@ Research work folder, you can find some area of my research and research questio
 You can also check the **Releases** page to find extended, proof-oriented, or support versions prepared for conference or journal submissions.
 
 Currently available:
-- **[1] Probabilistic Timed Obstruction Temporal Logic (PTOTL)** — extended version of the PTOTL paper submitted to AAMAS 2025, including full proofs, improved figures, and additional examples.
+- **[1] [Probabilistic Timed Obstruction Temporal Logic (PTOTL)](https://github.com/axeloscar/research/releases/download/papers/PTOTL_Extended.pdf)** — extended version of the PTOTL paper submitted to AAMAS 2025, including full proofs, improved figures, and additional examples.
 
 ## Research Interests
 
