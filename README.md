@@ -5,7 +5,7 @@ Research work folder, you can find some area of my research and research questio
 You can also check the **Releases** page to find extended, proof-oriented, or support versions prepared for conference or journal submissions.
 
 Currently available:
-- **[1] [Probabilistic Timed Obstruction Temporal Logic (PTOTL)](https://github.com/axeloscar/research/releases/download/papers/PTOTL_Extended.pdf)** — extended version of the PTOTL paper submitted to AAMAS 2025, including full proofs, improved figures, and additional examples.
+- **[1] - [A Verification Framework for Obstruction, Probability, and Time (PTOTL)](https://github.com/axeloscar/research/releases/download/papers/PTOTL_Extended.pdf)** — extended version of the paper for the PTOTL logic, published at AAMAS 2026, including full proofs, improved figures, additional examples, and extended definition.
 
 ## Research Interests
 
@@ -39,3 +39,4 @@ My current work especially focuses on:
 - formal reasoning about Moving Target Defense strategies
 - verification of security properties in automotive cyber-physical systems
 - bridging theoretical models with realistic system architectures and attack scenarios
+- Genrative IA to create property and reduce siz of model with an extension of CIGUAR methods
